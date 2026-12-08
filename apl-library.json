@@ -1,0 +1,20 @@
+{
+  "name": "grc_utils",
+  "package": "grc-utils",
+  "version": "1.0.0",
+  "title": "مكتبة grc_utils — مكتبة grc_utils للغة APL للغة APL",
+  "description": "مكتبة grc_utils للغة APL. كلمات عربية للغة APL تلف حزمة grc_utils.",
+  "entry": "grc_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "grc-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "grc_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-grc_utils"
+}
